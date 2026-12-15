@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let num1, num2;
+        num1 = prompt('enter first number:');
+        num = prompt('enter second number;');
+
+        function add(a, b){
+            return a+b;
+        }
+
+        function sub(a, b){
+            return a-b;
+
+        }
+        function mulp(a ,b){
+            return a*b;
+        }
+        function divide(a, b){
+            return a/b;
+        }
+        function power(a, b){
+            return a**b;
+
+        }
+        function perc(a, b){
+            return (a/b)*100+'%';
+        }
+        function fac(a){
+            let f = 1;
+            for(let i = 1; i<=a; i++){
+                f = f*i;
+            }
+            return f;
+        }
+        Document.write(num+' % '+num2+'  =   '+fac(num1  ));
+        Document.write(num1+  '+ ' +num2+ ' = '+add(num))
+
+ 
+    
+
+
+        
+
+
+
+   </script>
+    
+</body>
+</html>
